@@ -1,4 +1,4 @@
-Welcome to the crynut84.github.io wiki!
+##Welcome to the crynut84.github.io wiki!
 
 1. 설치
 2. 설정
